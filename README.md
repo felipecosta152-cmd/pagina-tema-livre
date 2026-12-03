@@ -2,6 +2,8 @@
 
 Página simples sobre cachorros com uma calculadora de idade.
 
+Autor: Felipe Costa
+
 ## Como executar
 
 Abra o arquivo `index.html` no navegador.
