@@ -1,0 +1,20 @@
+/* Aparência geral */
+body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f5; }
+
+/* Topo e rodapé */
+header, footer { background: #2563eb; color: white; padding: 16px; text-align: center; }
+nav a { color: #facc15; margin: 0 8px; }
+
+/* Conteúdo e imagem */
+main { max-width: 800px; margin: auto; padding: 16px; }
+img { max-width: 100%; }
+
+/* Formulário */
+form { display: grid; gap: 8px; }
+input, button { padding: 10px; font-size: 1rem; }
+button { background: #facc15; border: 0; cursor: pointer; }
+
+/* Celular */
+@media (max-width: 600px) {
+  h1 { font-size: 1.4rem; }
+}
